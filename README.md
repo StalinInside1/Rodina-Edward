@@ -6,7 +6,7 @@
 
 [Скачать последнюю версию](https://github.com/StalinInside1/Rodina-Edward/releases/latest) · [Официальный сайт Rodina RP](https://rodina-rp.com)
 
-![Последний релиз](https://img.shields.io/github/v/release/StalinInside1/Rodina-Edward?label=последний%20релиз&color=377DFF)
+![Последний релиз](https://img.shields.io/github/v/release/StalinInside1/Rodina-Edward?label=последний%20релиз&color=377DFF) [![Всего скачиваний](https://img.shields.io/github/downloads/StalinInside1/Rodina-Edward/total?label=%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9&color=2ea44f)](https://github.com/StalinInside1/Rodina-Edward/releases)
 
 ---
 
